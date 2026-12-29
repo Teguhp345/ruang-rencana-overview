@@ -45,9 +45,9 @@ flowchart LR
 
 ## Read more
 
-- [Key decisions](docs/decisions.md): what I chose and why
-- [Working with AI](docs/ai-workflow.md): the process behind this project
-- [Project rules](docs/project-rules.md): the brief I give the AI, shortened
+- [Key decisions](decisions.md): what I chose and why
+- [Working with AI](ai-workflow.md): the process behind this project
+- [Project rules](project-rules.md): the brief I give the AI, shortened
 
 ## Contact
 
